@@ -1,2 +1,0 @@
-# Preambolo
-N. II. - Legge sulle fonti del diritto (La presente legge ha cessato di essere in vigore con il 31 dicembre 2008, in quanto è stata sostituita dalla nuova legge sulle fonti del diritto 1 ottobre 2008, n. LXXI, entrata in vigore dal 1° gennaio 2009.) 7 giugno 1929 PIO PP. XI Di Nostro moto proprio e certa scienza, colla pienezza della Nostra sovrana autorità, abbiamo ordinato ed ordiniamo quanto appresso, da osservarsi come legge dello Stato:
