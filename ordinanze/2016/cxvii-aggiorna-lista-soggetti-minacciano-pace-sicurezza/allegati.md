@@ -1,0 +1,3 @@
+# Allegati
+TABELLA A Name of Individual or Entity Additional Information Listing Information NAYEF SALAM MUHAMMAD UJAYM AL-HABABI Title: Sheikh. DOB: a) 1981 b) Approximately 1980. POB: Saudi Arabia. A.k.a.: Nayf Salam Muhammad Ujaym al-Hababi. A.k.a.: a) Faruq al-Qahtani b) Faruq al-Qatari c) Farouq al-Qahtani al Qatari d) Sheikh Farooq al-Qahtani e) Shaykh Imran Farouk f) Sheikh Faroq al-Qatari Nationality: a) Saudi Arabia b) Qatar. Passport no.: Qatari passport number 592667 issued on 3 May 2007. Address: Afghanistan (since 2009). Al-Qaida (QDe.004) emir for the eastern zone of Afghanistan. Has led an Al-Qaida battalion in Afghanistan since at least mid-2010.
+Listed on: 28 Mar. 2016
