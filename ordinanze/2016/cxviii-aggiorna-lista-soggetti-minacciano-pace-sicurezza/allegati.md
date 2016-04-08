@@ -1,0 +1,10 @@
+# Allegati
+TABELLA A Name of Individual or Entity Additional Information Listing Information ABU ZAYD UMAR DORDA Title: na Designation: a) Position: Director, External Security Organisation. b) Head of external intelligence agency. DOB: 4 Apr. 1944. Nationality: na Passport no.: na. Address:
+Libya (Believed status/location: in custody in Libya) . Listed pursuant to paragraph 15 of resolution 1970 (Travel Ban).
+Listed on: 26 Feb. 2011 (amended on: 27 Jun. 2014 and 1 Apr. 2016) SAFIA FARKASH AL-BARASSI DOB: Approximately 1952 POB: Al Bayda, Libya. A.k.a.: Safia Farkash Mohammed Al- Hadad, born 1 Jan. 1953 (Oman passport no. 03825239, date of issue 4 May 2014, expiry 3 May 2024.). Passport no: 03825239. National identification no: Omani ID No.
+98606491. Address: a) Sultanate of Oman b) (Believed location - Egypt).Listed pursuant to paragraph 15 of resolution 1970 and paragraph 19 of resolution 1973 (Travel Ban, Asset Freeze).
+Listed on: 24 Jun. 2011 (amended on: 13 Feb. 2012, 2 Apr. 2012, 4 Sep. 2013, 26 Sep. 2014, and26 Mar. 2015 and 1 Apr. 2016) Soggetti individuati come destinatari del congelamento di beni ed altre risorse economiche TABELLA A SAYYID MOHAMMED QADHAF AL-DAM Title: na Designation: na DOB: 1948 POB: a) Sirte, Libya b) Egypt Good quality a.k.a.:
+Sayed M. Gaddef Eddam Low quality a.k.a.: na Nationality: na Passport no: Libyan passport No. 513519 National identification no: na Address: na.Other information: Listed pursuant to paragraph 15 of resolution 1970 (Travel Ban).
+Listed on: 26 Feb. 2011 (amended on: 1 Apr. 2016) MUTASSIM QADHAFI Designation: National Security Adviser DOB: a) 1976 b) 5 Feb. 1974 POB: Tripoli, Libya . A.k.a.: a) Almuatesem Bellah Muammer Qadhafi b) Mutassim Billah Abuminyar Qadhafi. A.k.a.: a) Muatasmblla b) Muatasimbllah c) Moatassam. Passport no: Libyan passport No. B/001897 National Listed pursuant to paragraphs 15 and 17 of resolution 1970 (Travel Ban, Asset Freeze). Believed status/location: deceased. Reportedly deceased in Sirte, Libya, on 20 October 2011.
+Listed on: 26 Feb. 2011 (amended on: 2 Apr. 2012, and 26 Sep. 2014 and 1 Apr.
+2016)
