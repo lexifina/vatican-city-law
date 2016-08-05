@@ -1,0 +1,7 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, cinque agosto duemilasedici GIUSEPPE Card. BERTELLO Presidente Name of Individual or Entity Additional Information Listing Information ASLAN AVGAZAROVICH BYUTUKAEV DOB: 22 Oct. 1974. POB: Kitaevka, Novoselitskiy District, Stavropol Region, Russian Federation. A.k.a.: a) Amir Khazmat , b) Abubakar. Nationality: Russian Federation.
+Address: Akharkho Street, 11, Katyr-Yurt, Achkhoy-Martanovskiy District, Republic of Chechnya, Russian Federation. Wanted by the authorities of the Russian Federation for terrorist crimes. Commands a suicide battalion of Riyadus- Salikhin Reconnaissance and Sabotage Battalion of Chechen Martyrs (RSRSBCM).
+Listed on: 3 Aug. 2016 AYRAT NASIMOVICH VAKHITOV DOB: 27 Mar. 1977. POB: Naberezhnye Chelny, Republic of Tatarstan, Russian Federation. A.k.a.:
+Salman Bulgarskiy. Nationality: Russian Federation. May use a fake passport of a Syrian or Iraqi citizen. Member of the Al-Nusrah Front for the People of the Levant (ANF), "Bulgar Group", leads a group of 100 fighters.
+Listed on: 3 Aug. 2016
