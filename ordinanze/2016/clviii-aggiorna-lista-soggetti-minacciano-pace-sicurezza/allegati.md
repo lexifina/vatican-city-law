@@ -1,0 +1,13 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information SIMON GATWECH DUAL Title: Major General. Designation: Chief of General Staff, SPLA in Opposition. DOB:
+1953. POB: a) Akobo, Jonglei State, Sudan/South Sudan b) Uror County, Jonglei State, Sudan/or South Sudan. A.k.a.: a) Simon Gatwich Dual b) Simon Getwech Dual c) Simon Gatwec Duel d) Simon Gatweach e) Simon Gatwick f) Simon Gatwech g) Simon Garwich. A.k.a.: a) General Gaduel b) Dhual. Address: Jonglei State, Sudan/South Sudan. Is the SPLM-IO Chief of General Staff and was previously the commander of opposition forces in Jonglei State. His forces conducted an early February 2015 attack in Jonglei State, and as of March 2015, he had tried to destroy the peace in Jonglei State through attacks on the civilian population. Photograph available for inclusion in the INTERPOL-UN Security Council Special Notice.
+Listed on: 1 Jul. 2015.
+Amended on 3 Nov. 2016.
+Tabella B Name of Individual or Entity Additional Information Listing Information AISHA MUAMMAR MUHAMMED ABU MINYAR QADHAFI DOB: 1978. POB: Tripoli, Libya. A.k.a.: Aisha Muhammed Abdul Salam (Libya Ppassport number: 215215). Passport no: Libya 428720. Address: Sultanate of Oman (Believed status/location: Sultanate of Oman). Listed pursuant to paragraphs 15 and 17 of resolution 1970 (Travel Ban, Asset Freeze).
+Listed on: 26 Feb. 2011 (amended on 11 Nov. 2016, 26 Sep. 2014, 21 Mar. 2013 and 2 Apr. 2012).
+HANNIBAL MUAMMAR QADHAFI DOB: 20 Sep. 1975. POB: Tripoli, Libya. Passport no: Libya B/002210. Address:
+Lebanon (in custody) Algeria (Believed status/location: Algeria). Listed pursuant to paragraphs 15 and 17 of resolution 1970 (Travel Ban, Asset Freeze).
+Listed on: 26 Feb. 2011 (amended on 11 Nov. 2016, 26 Sep. 2014 and 2 Apr. 2012) SAIF AL-ISLAM QADHAFI Designation: Director, Qadhafi Foundation. DOB: 25 Jun. 1972. POB: Tripoli, Libya.
+Passport no: Libya B014995. Address: Libya (Believed status/location: in custody in Libya. restricted freedom of movement in Zintan, Libya). Listed pursuant to paragraphs 15 and 17 of resolution 1970 (Travel Ban, Asset Freeze).
+Listed on: 26 Feb. 2011 ( amended on 11 Nov. 2016, 26 Sep. 2014 and 2 Apr. 2012) ABDELHAFIZ ZLITNI Designation: a) Minister for Planning and Finance in Colonel Qadhafi's Government. b) Secretary of the General People's Committee for Finance and Planning c) Temporary head of the Central Bank of Libya. DOB: 1935. Listed pursuant to paragraph 15 of resolution 1970 and paragraph 19 of resolution 1973 (Travel Ban, Asset Freeze).
+Listed on: 24 Jun. 2011 (amended on 11 Nov. 2016 and 26 Sep. 2014)
