@@ -1,0 +1,12 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information BASSAM AHMAD AL-HASRI DOB: a) 1 Jan. 1969 b) Approximately 1971. POB: a) Qalamun, Damascus Province, Syrian Arab Republic b) Ghutah, Damascus Province, Syrian Arab Republic c) Tadamon, Rif Dimashq, Syrian Arab Republic Good quality a.k.a.: Bassam Ahmad Husari. A.k.a.: a) Abu Ahmad Akhlaq b) Abu Ahmad al-Shami Nationality: a) Syrian Arab Republic b) State of Palestine. Address: Syrian Arab Republic (Southern. Location as of July 2016).
+Leader of Al-Nusrah Front for the People of the Levant for southern Syrian Arab Republic since July 2016.
+Listed on: 22 Feb. 2017.
+IYAD NAZMI SALIH KHALIL DOB: 1974. POB: Syrian Arab Republic. A.k.a.: a) Ayyad Nazmi Salih Khalil b) Eyad Nazmi Saleh Khali. A.k.a.: a) Iyad al-Toubasi b) Iyad al-Tubasi c) Abu al-Darda' d) Abu- Julaybib al-Urduni e) Abu-Julaybib Nationality: Jordan Passport no: a) Jordan 654781 (approximately issued in 2009) b) Jordan 286062 (issued on 5 April 1999 at Zarqa, Jordan, expired on 4 April 2004) Address: Syrian Arab Republic (Coastal area of. Location as of April 2016) . Leader of Al-Nusrah Front for the People of the Levant (QDe.137) for coastal area of Syrian Arab Republic since March 2016.
+Listed on: 22 Feb. 2017.
+GHALIB ABDULLAH AL-ZAIDI DOB: a) 1975 b) 1970 POB: Raqqah Region, Marib Governorate, Yemen. A.k.a.: a) Ghalib Abdallah al-Zaydi b) Ghalib Abdallah Ali al-Zaydi. A.k.a.: Ghalib al Zaydi.
+Nationality: Yemen A leader of Al-Qaida in the Arabian Peninsula in Marib Governorate, Yemen since 2015. Provided AQAP with weapons, funding and recruits.
+Listed on: 22 Feb. 2017 .
+Tabella A NAYIF SALIH SALIM AL-QAYSI DOB: 1983. POB: Al Baydah Governorate, Yemen. A.k.a.: Naif Saleh Salem al Qaisi.
+A.k.a.: Nayif al-Ghaysi . Nationality: Yemen Passport no: Yemen 04796738. Address: a) Al-Baydah Governorate, Yemen b) Sana'a, Yemen (previous location) . Senior official and a financial supporter of Al-Qaida in the Arabian Peninsula. Facilitated the expansion of AQAP in al-Bayda Governorate, Yemen. Involved in planning AQAP's militant operations in Yemen and financed AQAP training camps in 2015.
+Listed on: 22 Feb. 2017 Tabella B Name of Individual or Entity Additional Information Listing Information IRAQI STATE ENTERPRISE FOR FOODSTUFFS TRADING A.k.a.: na F.k.a.: na Address: P.O. Box 548, Baghdad, Iraq Listed on: 26 Apr. 2004, 8 ottobre 2013, N. XXVII .
