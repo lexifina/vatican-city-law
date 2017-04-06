@@ -1,0 +1,9 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, sei aprile duemiladiciassette GIUSEPPE Card. BERTELLO Presidente Name of Individual or Entity Additional Information Listing Information RADI ABD EL SAMIE ABOU EL YAZID EL AYASHI Title: na. Designation: na. DOB: 2 Jan. 1972. POB: El Gharbia Governorate, Egypt .
+A.k.a.: na. A.k.a.: Mera'I. Nationality: Egypt na Passport no: na. National identification no:
+na. Address: Via Cilea 40, Milan, Italy (Domicile). Sentenced to ten years of imprisonment by the Court of first instance of Milan on 21 Sep. 2006. In custody in Italy. Due for release on 6 Jan. 2012. Subject to expulsion from Italy after serving the sentence.
+Listed on: 12 Nov. 2003 (amended on 9 Sep. 2005, 21 Dec. 2007, 16 May 2011, 29 Mar. 2017), 8 ottobre 2013, N. XXVII .
+MUJAHIDIN INDONESIAN TIMUR (MIT) A.k.a.: a) Mujahidin of Eastern Indonesia b) East Indonesia Mujahideen c) Mujahidin Indonesia Timor d) Mujahidin Indonesia Barat (MIB) e) Mujahidin of Western Indonesia.
+F.k.a.: na Address: Indonesia . Terrorist group linked to Islamic State in Iraq and the Levant (ISIL), listed as Al-Qaida in Iraq (QDe.115), Jemaah Islamiyah (JI) (QDe.092), and Jemmah Anshorut Tauhid (JAT) (QDe.133). Operates in Java and Sulawesi, Indonesia and also active in Indonesia's eastern provinces. Its former leader is was Abu Wardah, a.k.a. Santoso (deceased not listed).
+Listed on: 29 Sep. 2015 (amended on 30 Mar. 2017).
