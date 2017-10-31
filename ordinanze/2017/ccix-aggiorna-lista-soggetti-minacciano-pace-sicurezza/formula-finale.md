@@ -1,0 +1,4 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, trentuno ottobre duemiladiciassette GIUSEPPE Card. BERTELLO Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information CAPRICORN A.k.a.: na F.k.a.: na Address: na. IMO: 8900878. Listed pursuant to paragraphs 10(a) and 10 (b) of resolution 2146 (2014), as extended and modified by paragraph 2 of resolution 2362 (2017) (prohibition to load, transport or discharge; prohibition to enter ports).
+Listed on: 21 Jul. 2017
