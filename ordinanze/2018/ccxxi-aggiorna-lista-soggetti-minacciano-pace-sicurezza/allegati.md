@@ -1,0 +1,11 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information SEIFALLAH BEN OMAR BEN MOHAMED BEN HASSINE Title: na Designation: na DOB: 8 Nov. 1965 POB: Tunis, Tunisia. A.k.a.: a) Seif Allah ben Hocine b) Saifallah ben Hassine c) Sayf Allah 'Umar bin Hassayn d) Seifallah ben Amor ben Hassine e) Sayf Allah bin Hussayn. A.k.a.: a) Abu Iyyadh al-Tunisi b) Abou Iyadh el-Tounsi c) Abu Ayyad al-Tunisi d) Abou Aayadh e) AbouIyadh. Nationality: Tunisia. Passport no: na Tunisia number G557170, issued on 16 Nov. 1989 . National identification no: na Tunisia National Identification Card 05054425, issued on 3 May 2011 (issued in Hammam Lif). Address: na a) 60 Rue de la Libye, Hammam Lif, Ben Arous, Tunisia b) Libya (possible location as at Jul.
+2017). Founder of the Tunisian Combatant Group (QDe.090) and leader of Ansar al- Shari'a in Tunisia (AAS-T)(QDe.143). Arrest warrant issued by Tunisian Court of First Instance on 23 Aug. 2013.
+Listed on: 23 Sep. 2014 (amended on 15 Feb. 2017, 26 Dec.2017).
+Tabella B Name of Individual or Entity Additional Information Listing Information SANHA CLUSSÉ Title: na. Designation: a) Captain (Navy) b) Acting Navy Chief of Staff. DOB: 28 Sep.
+1965. Nationality: Guinea-Bissau. Passport no: number SA0000515, issued on 8 Dec.
+2003, issued in Guinea-Bissau (Expiration date 29 Aug. 2013). Clussé was listed on 18 Jul. 2012 pursuant to paragraph 4 of resolution 2048 (2012) as "Member of the "Military Command" which has assumed responsibility for the coup d'état of 12 April 2012. Very close to António Injai. Sanha Clussé integrated the "Military Command" delegation that met with ECOWAS in Abidjan on 26 April 2012." Father's name is Clusse Mutcha;
+Mother's name is Dalu Imbungue.
+Listed on: 18 Jul. 2012 .
+ZAYN AL-ABIDIN MUHAMMAD HUSSEIN DOB: 12 Mar. 1971. POB: Riyadh, Saudi Arabia. A.k.a.: a) Abd Al-Hadi Al-Wahab b) Zain Al-Abidin Muhammad Husain c) Zayn Al-Abidin Muhammad Husayn d) Zeinulabideen Muhammed Husein Abu Zubeidah. A.k.a.: a) Abu Zubaydah b) Abu Zubaida c) Tariq Hani Nationality: Palestino.Close associate of Usama bin Laden (deceased) and facilitator of terrorist travel. In custody of the United States of America as at Jul. 2007.
+Listed on: 25 Jan. 2001 (amended on 10 Apr. 2003, 25 Jul. 2006, 23 Apr. 2007, 18 Jul. 2007, 27 Jul. 2007, 17 Jul. 2009, 16 Dec. 2010).
