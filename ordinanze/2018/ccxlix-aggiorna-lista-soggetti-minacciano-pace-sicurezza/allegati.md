@@ -1,0 +1,13 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information RI HONG-SOP Title: na Designation: Former director, Yongbyon Nuclear Research Center, and Head of Nuclear Weapons Institute. DOB: 1940. POB: na . Nationality: Democratic People's Republic of Korea. Passport no: na National identification no: na Address: na. Former director, Yongbyon Nuclear Research Center, oversaw three core facilities that assist in the production of weapons-grade plutonium: the Fuel Fabrication Facility, the Nuclear Reactor, and the Reprocessing Plant.
+Listed on: 16 Jul. 2009 (amended on 9 July 2018) MUNITIONS INDUSTRY DEPARTMENT A.k.a.: a) Military Supplies Industry Department b) MID. F.k.a.: na. Address: Pyongyang, Democratic People's Republic of Korea. The Munitions Industry Department is involved in key aspects of the DPRK's missile program. MID is responsible for overseeing the development of the DPRK's ballistic missiles, including the Taepo Dong-2. The MID oversees the DPRK's weapons production and R&D programs, including the DPRK's ballistic missile program. The Second Economic Committee and the Second Academy of Natural Sciences – also designated in August 2010 – are subordinate to the MID.
+The MID in recent years has worked to develop the KN08 road-mobile ICBM. The MID oversees the DPRK's nuclear program. The Nuclear Weapons Institute is subordinate to the MID.
+Listed on: 2 Mar. 2016 (amended on 9 July 2018) DJAMEL LOUNICI DOB: 1 Feb. 1962 POB: Algiers, Algeria. A.k.a.: Jamal Lounici . A.k.a.: na.
+Nationality: Algeria. National identification no: na Address: Algeria. Father's name is Abdelkader. Mother's name is JDjohra Birouch. Returned from France to Algeria where he resides since Sep. 2008.
+Listed on: 16 Jan. 2004 (amended on 7 Apr. 2008, 2 Dec. 2008, 30 Jan. 2009, 16 May 2011, 14 Feb. 2018, 29 May 2018) .
+Tabella B Name of Individual or Entity Additional Information Listing Information GENERAL ESTABLISHMENT FOR GRAIN TRADING A.k.a.: a) GRAIN BOARD OF IRAQ b) STATE ORGANIZATION OF GRAIN. F.k.a.:
+na Address: a) P.O. Box 329, Bab Al Mouadham‑Midan, Baghdad, Iraq; b) P.O. Box 2261, Allque, Irkheta, Karada Al‑Shakira, Baghdad, Iraq .
+Listed on: 26 Apr. 2004 IRAQI LIFE INSURANCE COMPANY A.k.a.: na . F.k.a.: na. Address: a) Aqaba Bin Nafie Square, P.O. Box 989, Baghdad, Iraq;
+b) P.O. Box 989, Karradah Al Sharkiya, Baghdad, Iraq.
+Listed on: 26 Apr. 2004 NATIONAL INSURANCE COMPANY [Iraq] A.k.a.: na F.k.a.: na Address: a) Khullani Street, P.O. Box 248, Baghdad, Iraq b) Aman Building, Khullani Square, Baghdad, Iraq .
+Listed on: 26 Apr. 2004
