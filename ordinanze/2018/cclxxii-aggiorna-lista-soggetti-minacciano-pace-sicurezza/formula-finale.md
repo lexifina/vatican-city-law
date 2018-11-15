@@ -1,0 +1,4 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediant e affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Quindici novembre duemiladiciotto GIUSEPPE Card. BERTELLO Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information MAYSAN SUGAR STATE ENTERPRISE A.k.a.: na F.k.a.: na Address: a) P.O. Box 9, Amara, Maysan, Iraq b) P.O. Box 3028, Maysan, Iraq .
+Listed on: 26 Apr. 2004.
