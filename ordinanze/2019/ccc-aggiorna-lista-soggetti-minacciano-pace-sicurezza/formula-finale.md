@@ -1,0 +1,5 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Due aprile duemiladiciannove GIUSEPPE Card. BERTELLO Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information TARIQ GIDAR GROUP (TGG) A.k.a.: a) TEHRIK-E-TALIBAN-TARIQ GIDAR GROUP, b) TTP-TARIQ GIDAR GROUP, c) TEHREEK-I-TALIBAN PAKISTAN GEEDAR GROUP ,d) TTP GEEDAR GROUP, e) TARIQ GEEDAR GROUP, f) COMMANDER TARIQ AFRIDI GROUP, g) TARIQ AFRIDI GROUP, h) TARIQ GIDAR AFRIDI GROUP, i) THE ASIAN TIGERS.
+Address: (Afghanistan/Pakistan border region). Splinter group of Tehrik-e Taliban Pakistan (TTP) (QDe.132). The group was formed in Darra Adam Khel, Federally Administered Tribal Area (FATA), Pakistan, in 2007.
+Listed on: 22 Mar. 2019 .
