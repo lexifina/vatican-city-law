@@ -1,0 +1,8 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed i suoi allegati saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, 17 febbraio duemilaventi GIUSEPPE Card. BERTELLO Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information AMADOU KOUFA DOB: Approximately 1958. POB: Koufa, Mali. A.k.a.: a) Amadou Barry b) Amadou Kouffa c) Hamadoun Koufa d) Hamadoun Kouffa e) Hamadou Koufa f) Hamadou Kouffa.
+Nationality: na Passport no: na. National identification no: na. Address: Mali . Founder of the Katiba Macina of Jama'a Nusrat ul-Islam wa al-Muslimin (JNIM) , executive of the Organization of Al-Qaida in the Islamic Maghreb (AQIM) .
+Listed on: 4 Feb.2020.
+SEKA BALUKU Designation: Overall leader of the Allied. Democratic Forces (ADF) . DOB:
+approximately 1977. POB: na. A.k.a.: a) Mzee Kajaju b) Musa c) Lumu d) Lumonde, Nationality: Uganda. Passport no.: na. National Identification. Address: Last known location is Kajuju camp of Medina II, Beni territory, North Kivu, DRC (last known location). Longtime member of the ADF (CDe.001), Baluku used to be the second in command to ADF founder Jamil Mukulu (CDi.015) until he took over after FARDC military operation Sukola I in 2014.
+Listed on: 6 February 2020.
