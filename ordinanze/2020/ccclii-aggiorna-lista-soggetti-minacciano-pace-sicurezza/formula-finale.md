@@ -1,0 +1,5 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Ventisei marzo 2020 GIUSEPPE Card. BERTELLO Presidente Name of Individual or Entity Additional Information Listing Information IBRAHIM MOHAMED KHALIL DOB: 2 Jul. 1975. POB: Dayr Az-Zawr, Syrian Arab Republic. A.k.a.: a) Khalil Ibrahim Jassem born 2 May 1972 in Baghdad, Iraq b) Khalil Ibrahim Mohammad born 3 Jul. 1975 in Mosul, Iraq c) Khalil Ibrahim Al Zafiri (born 1972) d) Khalil born 2 May 1975 e) Khalil Ibrahim al-Zahiri born 2 Jul. 1975 in Mosul. Nationality: Syrian Arab Republic. Passport no: Temporary suspension of deportation number T04338017 (issued by Alien's Office of the City of Mainz, expired on 8 May
+2013) .
+Listed on 8 november 2013
