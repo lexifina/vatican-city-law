@@ -1,0 +1,5 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information Amir Muhammad Sa'id Abdal-Rahman al-Mawla DOB: a) 5 Oct. 1976 b) 1 Oct. 1976 POB: a) Tall'Afar, Iraq b) Mosul, Iraq. A.k.a.: a) Abu Ibrahim al-Hashimi al-Qurashi b) Hajji Abdallah c) Abu 'Umar al-Turkmani d) Abdullah Qardash e) Abu 'Abdullah Qardash f) al-Hajj Abdullah Qardash g) Hajji Abdullah Al-Afari h) `Abdul Amir Muhammad Sa'id Salbi i) Muhammad Sa'id `Abd-al- Rahman al-Mawla j) Amir Muhammad Sa'id 'Abd-al-Rahman Muhammad al-Mula Low quality a.k.a.: a) Al-Ustadh b) Ustadh Ahmad Nationality: Iraq. Leader of Islamic State in Iraq Iraq and the Levant, listed as Al-Qaida in Iraq (QDe.115).
+Listed on: 21 May 2020 Tabella B Name of Individual or Entity Additional Information Listing Information YUK TUNG ENERGY PTE LTD A.k.a.: na F.k.a.: na Address: 17-22, UOB Plaza 2, Raffles Place, 80 Raffles Place, #17- 22 UOB Plaza, Singapore, 048624, Singapore. Ship manager and commercial manager of the YUK TUNG, which conducted ship-to-ship transfer of refined petroleum product.
+Listed on: 30 Mar.
+2018 (amended on 11 May 2020).
