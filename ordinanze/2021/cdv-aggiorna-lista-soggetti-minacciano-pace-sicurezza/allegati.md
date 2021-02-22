@@ -1,0 +1,6 @@
+# Allegati
+Tabella A Name of Individual or Entity Additional Information Listing Information SAID BEN ABDELHAKIM BEN OMAR AL-CHERIF DOB: 25 Jan. 1970. POB: Manzil Tmim, Tunisia. A.k.a.: a) Cherif Said born 25 Jan.
+1970 in Tunisia b) Binhamoda Hokri born 25 Jan. 1970 in Sosa, Tunisia c) Hcrif Ataf born 25 Jan. 1971 in Solisse, Tunisia d) Bin Homoda Chokri born 25 Jan. 1970 in Tunis, Tunisia e) Atef Cherif born 12 Dec. 1973 in Algeria f) Sherif Ataf born 12 Dec. 1973 in Aras, Algeria g) Ataf Cherif Said born 12 Dec. 1973 in Tunis, Tunisia h) Cherif Said born 25 Jan. 1970 in Tunis, Tunisia i) Cherif Said born 12 Dec. 1973 in Algeria Low quality a.k.a.: a) Djallal b) Youcef c) Abou Salman d) Said Tmimi Nationality: Tunisia. Passport no: Tunisia number M307968, issued on 8 Sep. 2001 (expired on 7 Sep. 2006). National identification no: na.
+paragraph 1 of Security Council resolution 2368, 2017 EMRAH ERDOGAN DOB: 2 Feb. 1988. POB: Karliova, Turkey. A.k.a.: a) Imraan Al-Kurdy b) Imraan c) Imran d) Imran ibn Hassan e) Salahaddin El Kurdy f) Salahaddin Al Kudy g) Salahaddin Al-Kurdy h) Salah Aldin i) Sulaiman j) Ismatollah k) Ismatullah l) Ismatullah Al Kurdy.
+Nationality: Germany Passport no: na. National identification no: Germany BPA C700RKL8R4, issued on 18 Feb. 2010 (expires on 17 Feb. 2016).
+paragraph 1 of Security Council resolution 2368, 2017 Tabella A
