@@ -1,0 +1,3 @@
+# Formula finale
+L'originale della medesima, munito del sigillo di Stato, sarà depositato nell'Archivio delle leggi dello Stato della Città del Vaticano ed il testo corrispondente sarà pubblicato, oltre che nel Supplemento degli Acta Apostolicae Sedis, mediante affissione nel cortile San Damaso, sulla porta degli Uffici del Governatorato, negli Uffici postali dello Stato dello Stato della Città del Vaticano e sul sito internet dello Stato della Città del Vaticano, mandandosi a chiunque spetti di osservarlo e di farlo osservare.
+Città del Vaticano, 21 giugno duemilaventuno GIUSEPPE Card. BERTELLO Presidente Il Segretario Generale
