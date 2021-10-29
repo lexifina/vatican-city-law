@@ -1,0 +1,7 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Ventinove ottobre Duemilaventuno + FERNANDO VERGEZ L.C.
+Presidente Name of Individual or Entity Additional Information Listing Information Osama Al Kuni Ibrahim Title: Manager of Al Nasr Detention Center in Zawiyah. Designation: na. DOB: 04 April 1976 .
+POB: Tripoli, Libya. A.k.a.: a) Osama Milad b) Osama al-Milad c) Osama Zawiya d) Osama Zawiyah
+e) Osama al Kuni.Nationality: Libya. Passport no: na . Address: Zawiyah, Libya . As de facto manager of the Al Nasr detention center the person concerned has directly, and/or through subordinates engaged in or provided support to acts that violate applicable international human rights law, or acts that constitute human rights abuses in Libya. The Person concerned has acted for or on behalf of or at the direction of two listed individuals intrinsically linked to the human trafficking activities of the Zawiyah network, namely Mohamed Kashlaf (LYi.025) and Abdulrahman al Milad (LYi.026).
+Listed on: 25 October 2021
