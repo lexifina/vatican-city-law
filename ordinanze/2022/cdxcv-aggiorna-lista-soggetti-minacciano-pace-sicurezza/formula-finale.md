@@ -1,0 +1,6 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Sette marzo Duemilaventidue + Fernando Vergez L.C.
+Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information ABD AL-MALIK MUHAMMAD YUSUF 'UTHMAN 'ABD AL-SALAM Title: na. Designation: na. DOB: 13 Jul. 1989. POB: na.A.k.a.: 'Abd al-Malik Muhammad Yusif 'Abdal-Salam. A.k.a.: a) 'Umar al-Qatari b) 'Umar al-Tayyar. Nationality: Jordan. Passport no: K475336, issued on 31 Aug. 2009, issued in Jordan (expired on 30 Aug. 2014). National identification no: na.
+Listed on: February 2017 NAYIF SALIH SALIM AL- QAYSI Title: na. Designation: na. DOB: 1983. POB: Al Baydah Governorate, Yemen. A.k.a.: Naif Saleh Salem al Qaisi. A.k.a.: Nayif al-Ghaysi. Nationality: Yemen. Passport no: Yemen 04796738 National identification no: na.
+Listed on: February 2017
