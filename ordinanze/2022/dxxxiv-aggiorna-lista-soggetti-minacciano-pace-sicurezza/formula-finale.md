@@ -1,0 +1,9 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Quattro ottobre Duemilaventidue Fernando Card. Vérgez A., L.C.
+Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information MANSUR AL-SA'ADI Designation: Major General, Houthi Commander of Yemen's Naval and Coastal Defense Forces.
+DOB: 1988. POB: Yemen. A.k.a.: n/a. A.k.a.: a) Mansoor Ahmed Al Saadi b) Mansur Ahmad al- Sa'adi c) Abu Sajjad. Nationality: Yemen. Passport no: n/a . National identification no: n/a.
+Address: Yemen. Houthi Naval Forces Chief of Staff, who has masterminded lethal attacks against international shipping in the Red Sea, plays a leading role in Houthi naval efforts that directly threaten the peace, security, and stability of Yemen.
+Listed on: 26 Sep. 2022 MOTLAQ AMER AL- MARRANI Designation: (Former) Deputy Head of the Houthi National Security Bureau (NSB) (intelligence agency). DOB: 1 Jan 1984. POB: Al-Jawf, Yemen. A.k.a.: a) Mutlaq Ali Aamer Al Marrani b) Abu Emad. A.k.a.: n/a. Nationality: Yemen. Passport no: n/a. National identification no: n/a. Address:
+Yemen. Former Deputy Head of the Houthi National Security Bureau (NSB), oversaw detainees of the NSB who were subjected to torture and other mistreatment while detained, planned and directed illegal arrests and detention of humanitarian workers and the unlawful diversion of humanitarian assistance in violation of international humanitarian law.
+Listed on: 26 Sep. 2022
