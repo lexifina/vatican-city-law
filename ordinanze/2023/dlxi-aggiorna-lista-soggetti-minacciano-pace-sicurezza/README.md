@@ -1,0 +1,10 @@
+# Ordinanza con la quale si aggiorna la lista dei soggetti che minacciano la pace e la sicurezza internazionale
+
+Ordinanza N. DLXI (2023). Promulgato il 2023-01-31; in vigore dal 2023-01-31.
+
+Fonte: [https://www.vaticanstate.va/it/stato-e-governo/legislazione-e-normativa/ordinanze-aggiornamento-lista-soggetti-che-minacciano-la-pace-e-sicurezza-internazionale.html?download=242:n-dlxi&start=40](https://www.vaticanstate.va/it/stato-e-governo/legislazione-e-normativa/ordinanze-aggiornamento-lista-soggetti-che-minacciano-la-pace-e-sicurezza-internazionale.html?download=242:n-dlxi&start=40) (PDF del Governatorato, sha256 `8f3e2dd2f9806feb`).
+
+| File | Disposizione |
+| --- | --- |
+| [`testo.md`](testo.md) | N. DLXI - Ordinanza con la quale si aggiorna la lista dei soggetti che minaccian |
+| [`formula-finale.md`](formula-finale.md) | Formula finale |

@@ -1,0 +1,5 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Trentuno gennaio Duemilaventitre Fernando Card. Vérgez A., L.C.
+Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information Islamic State In Iraq And the Levant In South-East Asia (ISIL-SEA, ISIL-South East Asia) A.k.a.: a) Islamic State East Asia Division, b) Dawlatul Islamiyah Waliyatul Mashriq. F.k.a.: na Address: na. Formed in June 2016 upon announcement by now-deceased Isnilon Hapilon (QDi.204). Associated with Islamic State in Iraq and the Levant, listed as Al-Qaida in Iraq.
+Listed on: 27 Jan. 2023.
