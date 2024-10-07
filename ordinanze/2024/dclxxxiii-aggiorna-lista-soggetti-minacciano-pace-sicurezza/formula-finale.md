@@ -1,0 +1,6 @@
+# Formula finale
+L'originale della presente ordinanza, munita del sigillo dello Stato, ed il suo allegato saranno depositati nell'Archivio delle Leggi dello Stato della Città del Vaticano e pubblicati nel supplemento degli Acta Apostolicae Sedis, mediante affissione sulla porta degli Uffici del Governatorato, nel cortile San Damaso, negli Uffici postali dello Stato e nel sito internet dello Stato della Città del Vaticano e dell'Autorità di Informazione Finanziaria.
+Città del Vaticano, Sette ottobre 2024 Fernando Card. Vérgez A., L.C.
+Presidente Il Segretario Generale Name of Individual or Entity Additional Information Listing Information PROPHANE VICTOR Title: na. Designation: Former member of the Haitian Parliament, involved in weapons trafficking and using violence to secure political gain. DOB: na POB: na. Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Haiti Passport no: na National identification no: na Address: na Other information: Gender: Male.
+Listed on: 27 Sep. 2024 LUCKSON ELAN Title: na. Designation: Leader of Gran Grif gang. DOB: 6 Jan.1988. POB: na. A.k.a.: na. A.k.a.: na.
+Nationality: Haiti. Passport no: na. National identification no: na. Address: na. OGender: Male Listed on: 27 Sep. 2024
