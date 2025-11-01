@@ -1,0 +1,4 @@
+# Formula finale
+L'originale del presente Decreto, munito del sigillo dello Stato, sia depositato nell'Archivio delle leggi dello Stato della Città del Vaticano e il testo corrispondente sia pubblicato mediante affissione presso il Cortile di San Damaso, alla porta degli Uffici Postali e del Palazzo del Governatorato e nel sito istituzionale dello Stato delle Città del Vaticano, e successivamente inserito nel Supplemento degli Acta Apostolicae Sedis, mandando a chiunque spetti di osservarlo e di farlo osservare.
+Città del Vaticano, 28 ottobre 2025.
+Il Presidente Visto Il Segretario Generale
