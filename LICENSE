@@ -5,8 +5,10 @@ The legal texts come from the Governatorato dello Stato della Città del Vatican
 
 The site states: "Copyright © 2026 by Governatorato dello Stato della Città del Vaticano | Tutti i diritti riservati".
 The copies used only for checking come from vatican.va and press.vatican.va (© Dicastero per la Comunicazione -
-Libreria Editrice Vaticana). No open licence is offered for these texts. This repository is private; whether and
-how it may be published is the owner's decision.
+Libreria Editrice Vaticana). No open licence is offered for these texts. Legge N. CXCVII of 1 September 2017,
+art. 2, applies copyright to the texts of the laws and official acts published by the Holy See
+and the State; the texts here are reproduced as the official law of the State, each with its
+source in its commit and folder README.
 
 Changes made by Lexifina: each law was converted to one Markdown file per provision, one paragraph per line;
 spacing, quotes and dashes were normalised; title headings were set in sentence case; annexes A to C (drawn

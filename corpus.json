@@ -1,0 +1,26 @@
+{
+  "corpus": "va/national/acts",
+  "name": "Vatican City State law: the Fundamental Law in its versions since 2001, and the laws, decrees, ordinances and treaties of the Governatorato's listing, each as enacted",
+  "label": "Vatican City",
+  "language": "it",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Enacted",
+      "Source",
+      "Kind"
+    ],
+    "time": "12:00 Europe/Vatican"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the law that made the version: \"Legge N. CCCLI (2020)\", \"Decreto N. DCCX (2024)\", \"Ordinanza N. CCIII (2017)\", \"Legge fondamentale 31.7.2026\"",
+  "citation": {
+    "file": "(legge-fondamentale|(?:leggi|decreti|ordinanze|regolamenti|motu-proprio|trattati|altri-atti)/[0-9]{4}/[^/]+)/art-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(art\\.?|articolo) ?{n}\\b"
+  },
+  "sources": [
+    "https://www.vaticanstate.va/it/stato-e-governo/legislazione-e-normativa.html"
+  ]
+}
