@@ -11,7 +11,7 @@ Il diritto dello Stato della Città del Vaticano come storia git: un file per di
 
 Fa parte di [lexifina/global-law](https://github.com/lexifina/global-law), un'unica storia git per il diritto di ogni Paese: questo è il diritto nazionale della Città del Vaticano, che global-law legge in `vatican-city/national/acts/`.
 
-**Che cosa contiene ora:** la Legge fondamentale, la costituzione dello Stato, nelle sue 4 versioni dal 22 febbraio 2001 (le leggi del 26 novembre 2000, del 13 maggio 2023 e del 31 luglio 2026 e il motu proprio del 19 novembre 2025), e la Legge sulle fonti del diritto, N. LXXI del 1° ottobre 2008, nel testo originario: 2 atti con 5 versioni. Il `README.md` di ogni atto ([`legge-fondamentale/`](legge-fondamentale/README.md), [`legge-fonti-diritto/`](legge-fonti-diritto/README.md)) elenca ogni disposizione, quante volte è cambiata e quando; [`data/laws.csv`](data/laws.csv) elenca ogni legge dell'archivio.
+**Che cosa contiene ora:** la Legge fondamentale, la costituzione dello Stato, nelle sue 4 versioni dal 22 febbraio 2001, e 210 atti dell'elenco ufficiale del Governatorato (164 ordinanze, 26 leggi, 19 decreti, 1 trattato), dal 1929 al 2026, ciascuno nel testo originario, e la Legge sulle fonti del diritto N. LXXI del 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) descrive le cartelle e le regole sulle date.
 
 Ogni atto è una cartella con un file per articolo, intestazione di titolo, preambolo e formula finale (`legge-fondamentale/art-008.md` è l'art. 8 della Legge fondamentale dello Stato della Città del Vaticano). Una Legge fondamentale viene sostituita per intero, non modificata, e i numeri degli articoli sono quelli della legge vigente nel giorno considerato: la legge del 2000 ha 20 articoli, quella del 2023 24 e quella del 2026 25, quindi `art-008.md` non contiene necessariamente la stessa disposizione sotto ciascuna legge.
 
@@ -60,7 +60,7 @@ Il primo commit di ogni atto è l'atto nel testo originario. A una Legge fondame
 - Ogni versione viene riletta da git nel giorno della sua entrata in vigore e nel giorno precedente (`tools/check_repo.py`) e deve corrispondere al corpus da cui è stata costruita (`data/corpus.sha256`): 0 differenze. I risultati sono in [`REPRODUCE.md`](REPRODUCE.md).
 - Ogni comma delle leggi del 2023 e del 2026 è stato confrontato con la copia HTML su vatican.va (`tools/verify.py`): la legge del 2026 corrisponde interamente; nella legge del 2023 differisce una virgola del preambolo, e si mantiene il testo del Governatorato.
 - La modifica del 2025 è riprodotta: il nuovo art. 8, n. 1, ripreso parola per parola dal motu proprio come stampato dal Governatorato, è applicato al testo del 2023.
-- Una seconda costruzione dagli stessi dati produce hash identici. La storia viene solo estesa: nessun commit di merge, nessuna data che torna indietro, nessun commit datato dopo la costruzione.
+- Una seconda costruzione dagli stessi dati produce hash identici. La storia viene solo estesa: nessun commit di merge, nessun commit riscritto. Gli atti dell'elenco del Governatorato sono stati aggiunti dopo, quindi le loro date (il giorno di entrata in vigore di ciascuno) tornano indietro da quel punto; al loro interno sono in ordine di data.
 - [vulnerabilities/](vulnerabilities/): possibili errori di redazione in questo diritto, trovati dai rilevatori di global-law e controllati a mano. Non ancora eseguito.
 
 ## Che cosa non mostra
@@ -68,7 +68,7 @@ Il primo commit di ogni atto è l'atto nel testo originario. A una Legge fondame
 - **La prima Legge fondamentale (7 giugno 1929, n. I)** e il preambolo della legge del 2000: il sito ufficiale non ne riporta il testo.
 - **Gli allegati da A a C** (i modelli della bandiera, dello stemma e del sigillo): sono disegni, esclusi.
 - **Le modifiche della LXXI:** il sito ufficiale la pubblica nel testo originario e non elenca atti modificativi.
-- **Altre leggi.** I codici a cui rinvia la LXXI (artt. da 4 a 8: il Codice civile, il Codice penale e il Codice di procedura penale italiani recepiti, e il Codice di procedura civile vaticano del 1946) e le altre leggi dello Stato, tra cui la legge n. VIII del 2013 (norme complementari in materia penale), non sono ancora qui.
+- **Altre leggi.** I codici a cui rinvia la LXXI (artt. da 4 a 8: il Codice civile, il Codice penale e il Codice di procedura penale italiani recepiti, e il Codice di procedura civile vaticano del 1946) non sono qui: sono testi italiani recepiti, o non pubblicati dal Governatorato. Ogni atto è nel testo originario: una legge modificativa è una cartella a sé, non applicata alla legge che modifica. Restano fuori gli atti pubblicati solo come scansione (nessun OCR) e quelli che entrano in vigore con la pubblicazione nel Supplemento degli AAS, il cui giorno non è nell'archivio.
 
 ## Fonti
 

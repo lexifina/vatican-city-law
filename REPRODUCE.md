@@ -16,7 +16,7 @@ Every response is cached by the sha256 of its URL, and the table above lists eve
 | Act | Title | Versions | Span |
 | --- | --- | ---: | --- |
 | `legge-fondamentale` | Legge fondamentale dello Stato della Città del Vaticano | 4 | 2001-02-22 to 2026-07-31 |
-| `legge-fonti-diritto` | Legge sulle fonti del diritto (N. LXXI, 1 ottobre 2008) | 1 | 2009-01-01 to 2009-01-01 |
+| `leggi/2008/lxxi-legge-sulle-fonti-del-diritto` | Legge sulle fonti del diritto (N. LXXI, 1 ottobre 2008) | 1 | 2009-01-01 to 2009-01-01 |
 
 The build made 5 commits:
 
@@ -103,3 +103,6 @@ Every word of law in this repository comes from the official sources above, thro
 
 The commit messages are written by `build.py` from the source data.
 
+## Governatorato listing build (2026-11-27)
+
+legge-fonti-diritto/ was moved to leggi/2008/lxxi-legge-sulle-fonti-del-diritto/ by one pure-rename commit. The laws, decrees, ordinances and treaties of the Governatorato's listing (https://www.vaticanstate.va/it/stato-e-governo/legislazione-e-normativa.html, 10 categories, catalogue.json) were then added by the build in Lexifina's build scripts (fetch.py and va_fetch_rev.py: one PDF at a time per slot, two slots; va_parse.py: the PDF text layer split into articles; va_build.py: one commit per act on its in-force day, rules in STRUCTURE.md). Each commit records the PDF's URL and sha256. No OCR is run: PDFs without a text layer are held. Acts that take effect on publication in the AAS Supplement, or seven days after it (LXXI art. 2, n. 2), are held because the publication day is not on the record. The Supplemento AAS N. 1 of 7 June 1929 is split into its laws N. II, IV, V and VI (in force that day, "nello stesso giorno della sua pubblicazione"); N. II is removed on 1 January 2009, when LXXI replaced it. Duplicate listings of one act are built once.
