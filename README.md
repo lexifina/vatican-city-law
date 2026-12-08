@@ -11,7 +11,7 @@ Il diritto dello Stato della Città del Vaticano come storia git: un file per di
 
 Fa parte di [lexifina/global-law](https://github.com/lexifina/global-law), un'unica storia git per il diritto di ogni Paese: questo è il diritto nazionale della Città del Vaticano, che global-law legge in `vatican-city/national/acts/`.
 
-**Che cosa contiene ora:** la Legge fondamentale, la costituzione dello Stato, nelle sue 4 versioni dal 22 febbraio 2001, e 210 atti dell'elenco ufficiale del Governatorato (164 ordinanze, 26 leggi, 19 decreti, 1 trattato), dal 1929 al 2026, ciascuno nel testo originario, e la Legge sulle fonti del diritto N. LXXI del 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) descrive le cartelle e le regole sulle date.
+**Che cosa contiene ora:** la Legge fondamentale, la costituzione dello Stato, nelle sue 4 versioni dal 22 febbraio 2001, e 214 atti dell'elenco ufficiale del Governatorato (164 ordinanze, 29 leggi, 20 decreti, 1 trattato), dal 1929 al 2026, ciascuno nel testo originario, e la Legge sulle fonti del diritto N. LXXI del 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) descrive le cartelle e le regole sulle date.
 
 Ogni atto è una cartella con un file per articolo, intestazione di titolo, preambolo e formula finale (`legge-fondamentale/art-008.md` è l'art. 8 della Legge fondamentale dello Stato della Città del Vaticano). Una Legge fondamentale viene sostituita per intero, non modificata, e i numeri degli articoli sono quelli della legge vigente nel giorno considerato: la legge del 2000 ha 20 articoli, quella del 2023 24 e quella del 2026 25, quindi `art-008.md` non contiene necessariamente la stessa disposizione sotto ciascuna legge.
 
@@ -68,7 +68,7 @@ Il primo commit di ogni atto è l'atto nel testo originario. A una Legge fondame
 - **La prima Legge fondamentale (7 giugno 1929, n. I)** e il preambolo della legge del 2000: il sito ufficiale non ne riporta il testo.
 - **Gli allegati da A a C** (i modelli della bandiera, dello stemma e del sigillo): sono disegni, esclusi.
 - **Le modifiche della LXXI:** il sito ufficiale la pubblica nel testo originario e non elenca atti modificativi.
-- **Altre leggi.** I codici a cui rinvia la LXXI (artt. da 4 a 8: il Codice civile, il Codice penale e il Codice di procedura penale italiani recepiti, e il Codice di procedura civile vaticano del 1946) non sono qui: sono testi italiani recepiti, o non pubblicati dal Governatorato. Ogni atto è nel testo originario: una legge modificativa è una cartella a sé, non applicata alla legge che modifica. Restano fuori gli atti pubblicati solo come scansione (nessun OCR) e quelli che entrano in vigore con la pubblicazione nel Supplemento degli AAS, il cui giorno non è nell'archivio.
+- **Altre leggi.** I codici a cui rinvia la LXXI (artt. da 4 a 8: il Codice civile, il Codice penale e il Codice di procedura penale italiani recepiti, e il Codice di procedura civile vaticano del 1946) non sono qui: sono testi italiani recepiti, o non pubblicati dal Governatorato. Ogni atto è nel testo originario: una legge modificativa è una cartella a sé, non applicata alla legge che modifica. Gli atti pubblicati solo come scansione sono letti con OCR (Tesseract, indicato nel trailer `Text-source`); restano fuori quelli che entrano in vigore con la pubblicazione nel Supplemento degli AAS, il cui giorno non è nell'archivio.
 
 ## Fonti
 

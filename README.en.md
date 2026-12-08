@@ -11,7 +11,7 @@ The law of Vatican City State as a git history: one file per provision, one comm
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Vatican City's national law, which global-law reads at `vatican-city/national/acts/`.
 
-**What is in it now:** the Fundamental Law, the State's constitution, in its 4 versions since 22 February 2001, and 210 acts from the Governatorato's official listing (164 ordinances, 26 laws, 19 decrees, 1 treaty), 1929 to 2026, each as enacted, and the Law on the sources of law, N. LXXI of 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) gives the folders and the dating rules.
+**What is in it now:** the Fundamental Law, the State's constitution, in its 4 versions since 22 February 2001, and 214 acts from the Governatorato's official listing (164 ordinances, 29 laws, 20 decrees, 1 treaty), 1929 to 2026, each as enacted, and the Law on the sources of law, N. LXXI of 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) gives the folders and the dating rules.
 
 Each act is a folder with one file per article, title heading, preamble and closing formula (`legge-fondamentale/art-008.md` is Art. 8 of the Legge fondamentale dello Stato della Città del Vaticano). A Fundamental Law is replaced whole, not amended, and article numbers are those of the law in force on the day: the 2000 law has 20 articles, the 2023 law 24 and the 2026 law 25, so `art-008.md` need not hold the same provision under each.
 
@@ -68,7 +68,7 @@ The first commit of each act is the act as enacted. A replacing Fundamental Law 
 - **The first Fundamental Law (7 June 1929, n. I)** and the 2000 law's preamble: the official site has no text of them.
 - **Annexes A to C** (the models of the flag, coat of arms and seal): drawings, left out.
 - **Amendments of LXXI:** the official site publishes it as enacted and lists no amending act.
-- **Other laws.** The codes LXXI applies (arts. 4 to 8: the Italian Civil Code, Criminal Code and Code of Criminal Procedure as received, and the Vatican Code of Civil Procedure of 1946) are not here: they are received Italian texts, or not published by the Governatorato. Every act is as enacted: an amending law is its own folder, not applied to the law it amends. Acts published only as scans (no OCR is run) and acts in force on publication in the AAS Supplement, whose day is not on the record, are held back.
+- **Other laws.** The codes LXXI applies (arts. 4 to 8: the Italian Civil Code, Criminal Code and Code of Criminal Procedure as received, and the Vatican Code of Civil Procedure of 1946) are not here: they are received Italian texts, or not published by the Governatorato. Every act is as enacted: an amending law is its own folder, not applied to the law it amends. Acts published only as scans are read by OCR (Tesseract, named in the `Text-source` trailer); acts in force on publication in the AAS Supplement, whose day is not on the record, are held back.
 
 ## Sources
 
