@@ -11,7 +11,7 @@ The law of Vatican City State as a git history: one file per provision, one comm
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Vatican City's national law, which global-law reads at `vatican-city/national/acts/`.
 
-**What is in it now:** the Fundamental Law, the State's constitution, in its 4 versions since 22 February 2001, and 215 acts from the Governatorato's official listing (164 ordinances, 30 laws, 20 decrees, 1 treaty), 1929 to 2026, each as enacted, and the Law on the sources of law, N. LXXI of 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) gives the folders and the dating rules.
+**What is in it now:** the Fundamental Law, the State's constitution, in its 4 versions since 22 February 2001, and 227 acts from the Governatorato's official listing (165 ordinances, 36 laws, 25 decrees, 1 treaty), 1929 to 2026, each as enacted, and the Law on the sources of law, N. LXXI of 2008 ([`leggi/2008/lxxi-legge-sulle-fonti-del-diritto/`](leggi/2008/lxxi-legge-sulle-fonti-del-diritto/README.md)). [`STRUCTURE.md`](STRUCTURE.md) gives the folders and the dating rules.
 
 Each act is a folder with one file per article, title heading, preamble and closing formula (`legge-fondamentale/art-008.md` is Art. 8 of the Legge fondamentale dello Stato della Città del Vaticano). A Fundamental Law is replaced whole, not amended, and article numbers are those of the law in force on the day: the 2000 law has 20 articles, the 2023 law 24 and the 2026 law 25, so `art-008.md` need not hold the same provision under each.
 
