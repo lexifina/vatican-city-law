@@ -376,7 +376,7 @@ def build():
         "Legge n. VIII of 2013 (criminal law) sits in corpus.d/50-legge-viii.json, unverified, because later laws "
         "amended it (e.g. N. CCCXXIX/CCCXXXVI of 2019 and N. DXXXI) and those changes are not yet replayed.",
     ]
-    ai_use = ["Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote fetch.py and parse.py, chose the sources and "
+    ai_use = ["An AI model wrote fetch.py and parse.py, chose the sources and "
               "made the decisions above. No model wrote or edited legal text; all law text is parsed by code from "
               "the official files. No model runs at build time."]
 

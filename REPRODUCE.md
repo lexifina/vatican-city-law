@@ -98,14 +98,14 @@ These results are from the check run on the build before this one, from the same
 
 ## What AI did and did not do
 
-The fetch, parse and check scripts were written by Claude Code running Claude Opus 5.5 (`claude-opus-5-5`) under Lexifina's direction.
+The fetch, parse and check scripts were written by an AI model under Lexifina's direction.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above, through code that anyone can rerun.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (Claude Opus 5.5, claude-opus-5-5) wrote fetch.py and parse.py, chose the sources and made the decisions above. No model wrote or edited legal text; all law text is parsed by code from the official files. No model runs at build time.
+- An AI model wrote fetch.py and parse.py, chose the sources and made the decisions above. No model wrote or edited legal text; all law text is parsed by code from the official files. No model runs at build time.
 
 ## Governatorato listing build (2026-11-27)
 
